@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY = `One Pound, One Perfect Banana Cake
-454g (1 lb) each: very ripe bananas, soft butter, sugar, eggs (about 8 large), plain flour. Plus 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla, 1 tsp cinnamon.
+454g (1 lb) each: very ripe bananas (peeled), soft butter, sugar, eggs (about 8 large), plain flour. Plus 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla, 1 tsp cinnamon.
 Heat oven to 325°F/165°C; grease and line a 9x5-in loaf pan. Mash bananas coarse, leaving pea-size chunks. Beat butter and sugar 3 minutes till pale and fluffy. Beat eggs in one at a time. Fold in flour, baking powder, salt and cinnamon, then banana and vanilla; stop at the last flour streak. Bake 65-75 minutes, foil tent at 40; done when a skewer comes out with moist crumbs. Cool 15 minutes in the pan. Deep-gold crust, silky crumb, warm banana in every bite.
 Variations: (1) fold in 100g toasted walnuts, finish with a brown-butter glaze; (2) swap 50g flour for cocoa and fold in 100g chocolate chips.
 Tips: moist crumb — black-speckled bananas, never overbake; even rise — room-temperature eggs, centre shelf; banana flavour — wrap and rest overnight, day two tastes twice as banana.`;
