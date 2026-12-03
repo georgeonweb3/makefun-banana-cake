@@ -8,10 +8,11 @@ import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY = `One Pound, One Perfect Banana Cake
-454g (1 lb) each: very ripe bananas (peeled), soft butter, sugar, eggs (about 8 large), plain flour. Plus 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla, 1 tsp cinnamon.
-Heat oven to 325°F/165°C; grease and line a 9x5-in loaf pan. Mash bananas coarse, leaving pea-size chunks. Beat butter and sugar 3 minutes till pale and fluffy. Beat eggs in one at a time. Fold in flour, baking powder, salt and cinnamon, then banana and vanilla; stop at the last flour streak. Bake 65-75 minutes, foil tent at 40; done when a skewer comes out with moist crumbs. Cool 15 minutes in the pan. Deep-gold crust, silky crumb, warm banana in every bite.
-Variations: (1) fold in 100g toasted walnuts, finish with a brown-butter glaze; (2) swap 50g flour for cocoa and fold in 100g chocolate chips.
-Tips: moist crumb — black-speckled bananas, never overbake; even rise — room-temperature eggs, centre shelf; banana flavour — wrap and rest overnight, day two tastes twice as banana.`;
+Crackling gold crust, melting crumb — first-timer proof.
+454g (1 lb) each: very ripe bananas (peeled), soft butter, sugar, eggs (9 large, shelled), plain flour. + 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla, 1 tsp cinnamon.
+1) Oven 325°F/165°C. Grease + line a 9x5-in loaf pan. 2) Mash bananas mostly smooth; pea-size chunks bake into banana pockets. 3) Beat butter + sugar 3 min, pale + fluffy: the lift. 4) Eggs in one at a time. 5) Fold in flour, baking powder, salt, cinnamon, banana, vanilla; stop at last streak. 6) Bake 65-75 min; foil tent at 40. Done: skewer shows moist crumbs, not wet batter. 7) Cool 15 min in pan.
+Variations: (1) Rum raisin — soak 100g raisins in 3 tbsp rum 30 min, drain, fold in; (2) Coconut lime — lime zest (2) + 50g coconut, toasted coconut on top.
+Tips: moist crumb — black peels, pull at moist crumbs; even rise — room-temperature eggs, centre shelf; banana flavour — wrap overnight, day two banana in every bite.`;
 
 const MAX_CHARS = 1000;
 
